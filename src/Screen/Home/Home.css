@@ -1,0 +1,288 @@
+
+.home-page {
+  min-height: 100vh;
+  background: #0b1020;
+  overflow: hidden;
+}
+
+.hero-section {
+  max-width: 1250px;
+  min-height: 650px;
+  margin: auto;
+  padding: 90px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #a9a0c9;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.hero-tag span {
+  width: 8px;
+  height: 8px;
+  background: #20c9b7;
+  border-radius: 50%;
+}
+
+.hero-content h1 {
+  font-size: clamp(40px, 5vw, 65px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -2px;
+  color: #ffffff;
+}
+
+.hero-content h1 span {
+  color: #9874ff;
+}
+
+.hero-description {
+  max-width: 490px;
+  margin-top: 24px;
+  color: #9ba5bc;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.explore-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #8055d9;
+  color: white;
+  padding: 15px 23px;
+  border-radius: 9px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  background: #9874ff;
+  color: white;
+  transform: translateY(-3px);
+}
+
+.watch-btn {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d7dbea;
+  font-weight: 500;
+}
+
+.watch-btn svg {
+  font-size: 22px;
+  color: #20c9b7;
+}
+
+.hero-trust {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 55px;
+}
+
+.trust-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: #1b2540;
+  color: #20c9b7;
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+.hero-trust p {
+  color: #ffffff;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.hero-trust p span {
+  color: #8993aa;
+}
+
+.hero-visual {
+  flex: 0 1 440px;
+  position: relative;
+  padding: 25px;
+}
+
+.visual-card {
+  min-height: 400px;
+  padding: 30px;
+  background: linear-gradient(145deg, #192342, #15182e);
+  border: 1px solid #30365a;
+  border-radius: 24px;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+}
+
+.visual-top {
+  display: flex;
+  justify-content: space-between;
+  color: #a6aec4;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.visual-top svg {
+  color: #20c9b7;
+  font-size: 20px;
+}
+
+.visual-circle {
+  width: 145px;
+  height: 145px;
+  margin: 55px auto 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8055d9, #20c9b7);
+  box-shadow: 0 0 60px rgba(128, 85, 217, 0.2);
+}
+
+.visual-circle svg {
+  font-size: 65px;
+  color: white;
+}
+
+.visual-card h2 {
+  text-align: center;
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.visual-card p {
+  text-align: center;
+  color: #9ba5bc;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.visual-bottom {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #343b56;
+  margin-top: 35px;
+  padding-top: 20px;
+  color: #20c9b7;
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.floating-badge {
+  position: absolute;
+  right: -5px;
+  bottom: 55px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  background: #222b45;
+  border: 1px solid #3c4260;
+  border-radius: 12px;
+  color: white;
+  font-size: 13px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.floating-badge svg {
+  color: #20c9b7;
+  font-size: 20px;
+}
+
+.stats-section {
+  max-width: 1194px;
+  margin: 0 auto 60px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  border-top: 1px solid #242c43;
+  border-bottom: 1px solid #242c43;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-item h2 {
+  color: #9874ff;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.stat-item p {
+  color: #aab2c5;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+  .hero-section {
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: 65px;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    padding: 55px 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .visual-card {
+    padding: 22px;
+    min-height: 360px;
+  }
+
+  .floating-badge {
+    right: 0;
+  }
+
+  .stats-section {
+    flex-direction: column;
+    gap: 30px;
+    margin: 0 20px 40px;
+  }
+}

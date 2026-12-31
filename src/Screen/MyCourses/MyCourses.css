@@ -1,0 +1,174 @@
+
+.my-courses-page {
+  min-height: 75vh;
+  padding: 75px 7%;
+  background: #0b1020;
+  color: #fff;
+}
+
+.my-courses-header {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.my-courses-tag {
+  color: #a78bfa;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.my-courses-header h1 {
+  font-size: 42px;
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.my-courses-header h1 span {
+  color: #a78bfa;
+}
+
+.my-courses-header p {
+  color: #a5aec4;
+}
+
+.my-courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 25px;
+}
+
+.my-course-card {
+  background: #151c31;
+  border: 1px solid #29334d;
+  border-radius: 18px;
+  padding: 25px;
+  transition: 0.3s ease;
+}
+
+.my-course-card:hover {
+  transform: translateY(-5px);
+  border-color: #8964e8;
+}
+
+.my-course-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.my-course-top span {
+  color: #a78bfa;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.my-course-top .course-status {
+  color: #4dd6b2;
+}
+
+.my-course-card h3 {
+  font-size: 21px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.my-course-card p {
+  color: #a5aec4;
+  font-size: 14px;
+}
+
+.my-course-info {
+  display: flex;
+  gap: 12px;
+  margin: 22px 0;
+  flex-wrap: wrap;
+}
+
+.my-course-info span {
+  background: #222b43;
+  color: #c5cce0;
+  padding: 7px 12px;
+  border-radius: 7px;
+  font-size: 12px;
+}
+
+.my-course-progress {
+  margin-bottom: 22px;
+}
+
+.progress-heading {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 10px;
+  color: #d5d9e6;
+}
+
+.progress-track {
+  height: 7px;
+  background: #303b55;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #8b5cf6, #2dd4bf);
+}
+
+.my-course-progress small {
+  display: block;
+  margin-top: 8px;
+  color: #929db5;
+}
+
+.my-course-button {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+  background: linear-gradient(135deg, #8055d9, #6040b5);
+  color: white;
+  padding: 12px;
+  border-radius: 9px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.my-course-button:hover {
+  color: white;
+  opacity: 0.85;
+}
+
+.my-courses-empty {
+  text-align: center;
+  background: #151c31;
+  border: 1px solid #29334d;
+  border-radius: 18px;
+  padding: 55px 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.my-courses-empty h2 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.my-courses-empty p {
+  color: #a5aec4;
+  margin-bottom: 25px;
+}
+
+@media (max-width: 600px) {
+  .my-courses-page {
+    padding: 55px 5%;
+  }
+
+  .my-courses-header h1 {
+    font-size: 32px;
+  }
+}

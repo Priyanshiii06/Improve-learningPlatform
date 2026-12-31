@@ -1,0 +1,134 @@
+
+.testimonials-section {
+  padding: 100px 7%;
+  background: #0b1020;
+}
+
+.testimonials-heading {
+  max-width: 650px;
+  text-align: center;
+  margin: 0 auto 55px;
+}
+
+.testimonials-heading h2 {
+  color: #ffffff;
+  font-size: 40px;
+  font-weight: 800;
+  margin-top: 15px;
+}
+
+.testimonials-heading h2 span {
+  color: #9874ff;
+}
+
+.testimonials-heading p {
+  color: #9ba5bc;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+.testimonials-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.testimonial-card {
+  padding: 28px;
+  background: #151e35;
+  border: 1px solid #27314d;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+  border-color: #8055d9;
+}
+
+.testimonial-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #20c9b7;
+  font-size: 22px;
+}
+
+.testimonial-top span {
+  color: #59617b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.testimonial-stars {
+  display: flex;
+  gap: 5px;
+  color: #ffc76a;
+  font-size: 15px;
+  margin-top: 25px;
+}
+
+.testimonial-review {
+  min-height: 100px;
+  color: #c0c7d7;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-top: 20px;
+}
+
+.testimonial-user {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border-top: 1px solid #29334c;
+  padding-top: 20px;
+  margin-top: 20px;
+}
+
+.user-avatar {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #8055d9, #20c9b7);
+  border-radius: 50%;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.testimonial-user h4 {
+  color: white;
+  font-size: 14px;
+  margin: 0;
+}
+
+.testimonial-user span {
+  display: block;
+  color: #929db5;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .testimonials-section {
+    padding: 70px 20px;
+  }
+
+  .testimonials-heading h2 {
+    font-size: 32px;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
